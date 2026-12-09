@@ -1,221 +1,367 @@
-
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 	<head>
 		<meta charset="UTF-8">
-		<title>Edmund Gentle</title>
-		<link href="https://fonts.googleapis.com/css?family=Lato|Mansalva&display=swap" rel="stylesheet">
-		
-		<style>
-			a {
-	color:inherit;
-}
-body, td, th {
-	font-family: 'Lato', Arial, sans-serif;
-	font-size:14px;
-	color:#333;
-}
-body {
-	background-color:#eee;
-	margin:0;
-	padding-bottom:50px;
-}
-#header {
-    width: 450px;
-    margin-left: auto;
-    margin-right: auto;
-    text-align: center;
-    color: #333;
-    border-bottom: 1px solid #ccc;
-    margin-bottom: 16px;
-    line-height: 76px;
-    margin-top: 36px;
-    padding-bottom: 35px;
-}
-#header h1 {
-	margin:0;
-	font-size:88px;
-	font-family: 'Mansalva', Arial, sans-serif;
-}
-#main {
-	width:850px;
-	margin-left:auto;
-	margin-right:auto;
-}
-#main h2 {
-	text-align:center;
-	font-size:24px;
-	text-shadow:1px 1px 5px rgba(0, 0, 0, 0.2);
-	margin-top:10px;
-}
-.gallery {
-	list-style:none;
-	margin:0;
-	padding:0;
-	text-align:center;
-	font-size:0;
-}
-.gallery li {
-	display:inline;
-}
-.gallery li a {
-	display:inline-block;
-	margin:5px;
-	box-shadow:1px 1px 5px rgba(0, 0, 0, 0.2);
-	transition: box-shadow .4s ease-in-out;
-	-moz-transition: box-shadow .4s ease-in-out;
-	-webkit-transition: box-shadow .4s ease-in-out;
-	height: 200px;
-	    border-radius: 5px;
-	    overflow: hidden;
-}
-.gallery li a:hover {
-	box-shadow:1px 1px 5px rgba(0, 0, 0, 0.5);
-}
-.gallery li a img {
-	border:0 !important;
-}
-			.gallery.past li a {
-				height:100px;
-			}
-			.gallery.past li a img {
-				width:100px;
-				height:100px;
-			}
-.social {
-	list-style:none;
-	margin:0;
-	padding:0;
-	text-align:center;
-	font-size:0;
-}
-.social li {
-	display:inline;
-}
-.social li a {
-	display:inline-block;
-	padding:25px;
-	border:1px solid #ccc;
-	background-color:#f8f8f8;
-	text-decoration:none;
-	margin:10px;
-	border-radius:2px;
-	background-repeat:no-repeat;
-	background-position:15px;
-	font-size:12px;
-	position: relative;
-    padding-left: 50px;
-}
-.social li a img {
-    position: absolute;
-    top: 15px;
-    left: 18px;
-    width: 24px;
-}
-.social li a:hover {
-	background-color:#eee;
-}
-.snippets_list {
-	list-style:none;
-	margin:0;
-	padding:0;
-	text-align:center;
-}
-.snippets_list li {
-	display:inline;
-}
-.snippets_list li a {
-	display:inline-block;
-	padding:10px 25px;
-	border:1px solid #ccc;
-	background-color:#f8f8f8;
-	text-decoration:none;
-	margin:10px;
-	border-radius:2px;
-	font-family:Tahoma;
-	font-size:12px;
-}
-.snippets_list li a:hover {
-	background-color:#eee;
-}
-		</style>
-		<link rel="stylesheet" href="/light/src/jquery.light.css" />
-		<script src="/light/lib/jquery-1.9.1.min.js"></script>
-		<script src="/light/src/jquery.light.js"></script>
-		<script>
-			$(function() {
-				$('a[rel=light]').light();
-			});
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>Edmund Gentle – Software Developer in Plymouth, UK</title>
+		<meta name="description" content="Edmund Gentle is a software developer based in Plymouth, UK. See his current and previous projects, including mobile apps, developer tools, open-source jQuery plugins, websites and WordPress themes.">
+		<meta name="author" content="Edmund Gentle">
+		<meta name="robots" content="index, follow">
+		<link rel="canonical" href="https://edmundgentle.com/">
+		<meta name="theme-color" content="#0d1117">
+		<meta name="color-scheme" content="dark">
+
+		<!-- Open Graph / social sharing -->
+		<meta property="og:type" content="profile">
+		<meta property="og:site_name" content="Edmund Gentle">
+		<meta property="og:title" content="Edmund Gentle – Software Developer in Plymouth, UK">
+		<meta property="og:description" content="Software developer based in Plymouth, UK. Mobile apps, developer tools, open-source plugins and websites.">
+		<meta property="og:url" content="https://edmundgentle.com/">
+		<meta property="og:locale" content="en_GB">
+		<meta property="profile:first_name" content="Edmund">
+		<meta property="profile:last_name" content="Gentle">
+		<meta name="twitter:card" content="summary">
+		<meta name="twitter:title" content="Edmund Gentle – Software Developer in Plymouth, UK">
+		<meta name="twitter:description" content="Software developer based in Plymouth, UK. Mobile apps, developer tools, open-source plugins and websites.">
+
+		<!-- Structured data -->
+		<script type="application/ld+json">
+		{
+			"@context": "https://schema.org",
+			"@type": "Person",
+			"name": "Edmund Gentle",
+			"url": "https://edmundgentle.com/",
+			"jobTitle": "Software Developer",
+			"address": {
+				"@type": "PostalAddress",
+				"addressLocality": "Plymouth",
+				"addressCountry": "GB"
+			},
+			"sameAs": [
+				"https://github.com/edmundgentle",
+				"https://uk.linkedin.com/in/edmundgentle",
+				"https://stackoverflow.com/users/1507262/edmund-gentle"
+			]
+		}
 		</script>
+
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+		<style>
+			*, *::before, *::after {
+				box-sizing: border-box;
+			}
+			:root {
+				--bg: #0d1117;
+				--panel: #161b22;
+				--border: #30363d;
+				--border-soft: #21262d;
+				--text: #c9d1d9;
+				--text-strong: #f0f6fc;
+				--muted: #8b949e;
+				--green: #7ee787;
+				--blue: #79c0ff;
+			}
+			body {
+				margin: 0;
+				background: var(--bg);
+				color: var(--text);
+				font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+				-webkit-text-size-adjust: 100%;
+			}
+			a {
+				color: inherit;
+				text-decoration: none;
+			}
+			a:focus-visible {
+				outline: 2px solid var(--green);
+				outline-offset: 2px;
+			}
+			img {
+				display: block;
+				max-width: 100%;
+				height: auto;
+			}
+			.wrap {
+				max-width: 1080px;
+				margin: 0 auto;
+				padding: 56px 24px 96px;
+				display: flex;
+				flex-direction: column;
+				gap: 56px;
+			}
+			.prompt {
+				margin: 0;
+				font-size: 15px;
+				color: var(--muted);
+			}
+			.prompt .user { color: var(--green); }
+			.prompt .path { color: var(--blue); }
+			.dollar { color: var(--green); }
+			.sr-only {
+				position: absolute;
+				width: 1px;
+				height: 1px;
+				overflow: hidden;
+				clip: rect(0 0 0 0);
+				white-space: nowrap;
+			}
+
+			/* Header */
+			header {
+				display: flex;
+				flex-direction: column;
+				gap: 20px;
+			}
+			h1 {
+				margin: 0;
+				font-size: clamp(36px, 8vw, 88px);
+				line-height: 1.05;
+				color: var(--text-strong);
+				font-weight: 700;
+			}
+			.cursor {
+				color: var(--green);
+				animation: blink 1.1s steps(1) infinite;
+			}
+			@keyframes blink {
+				50% { opacity: 0; }
+			}
+			.tagline {
+				margin: 0;
+				font-size: 18px;
+				color: var(--muted);
+			}
+			.social {
+				list-style: none;
+				margin: 8px 0 0;
+				padding: 0;
+				display: flex;
+				flex-wrap: wrap;
+				gap: 12px;
+			}
+			.social a {
+				display: flex;
+				align-items: center;
+				gap: 10px;
+				min-height: 48px;
+				padding: 12px 18px;
+				border: 1px solid var(--border);
+				border-radius: 6px;
+				background: var(--panel);
+				font-size: 14px;
+				transition: color .2s, border-color .2s;
+			}
+			.social a:hover,
+			.social a:focus-visible {
+				color: var(--green);
+				border-color: var(--green);
+			}
+			.social svg {
+				width: 18px;
+				height: 18px;
+				fill: currentColor;
+				flex-shrink: 0;
+			}
+
+			/* Sections */
+			section {
+				display: flex;
+				flex-direction: column;
+				gap: 20px;
+			}
+			h2 {
+				margin: 0;
+				font-size: 15px;
+				font-weight: 400;
+				color: var(--muted);
+			}
+
+			/* Current projects */
+			.projects {
+				list-style: none;
+				margin: 0;
+				padding: 0;
+				display: grid;
+				grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+				gap: 16px;
+			}
+			.card {
+				height: 100%;
+				display: flex;
+				flex-direction: column;
+				border: 1px solid var(--border);
+				border-radius: 8px;
+				background: var(--panel);
+				overflow: hidden;
+				transition: border-color .2s;
+			}
+			a.card:hover,
+			a.card:focus-visible {
+				border-color: var(--green);
+			}
+			.card img {
+				width: 100%;
+				aspect-ratio: 1 / 1;
+			}
+			.card-body {
+				padding: 14px;
+				display: flex;
+				flex-direction: column;
+				gap: 6px;
+				border-top: 1px solid var(--border);
+			}
+			.card-title {
+				font-size: 14px;
+				font-weight: 700;
+				color: var(--text-strong);
+			}
+			.card-kind {
+				font-size: 12px;
+				color: var(--muted);
+			}
+
+			/* Previous projects */
+			.archive {
+				list-style: none;
+				margin: 0;
+				padding: 0;
+				display: grid;
+				grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+				gap: 10px;
+			}
+			.item {
+				height: 100%;
+				display: flex;
+				align-items: center;
+				gap: 12px;
+				padding: 8px;
+				border: 1px solid var(--border-soft);
+				border-radius: 6px;
+				transition: border-color .2s;
+			}
+			a.item:hover,
+			a.item:focus-visible {
+				border-color: var(--green);
+			}
+			.item img {
+				width: 44px;
+				height: 44px;
+				border-radius: 4px;
+				flex-shrink: 0;
+				opacity: .85;
+			}
+			.item-text {
+				display: flex;
+				flex-direction: column;
+				gap: 3px;
+				min-width: 0;
+			}
+			.item-title {
+				font-size: 13px;
+				color: var(--text);
+			}
+			.item-kind {
+				font-size: 11px;
+				color: var(--muted);
+			}
+			.end-cursor {
+				display: inline-block;
+				width: 9px;
+				height: 17px;
+				background: var(--green);
+				vertical-align: -3px;
+				animation: blink 1.1s steps(1) infinite;
+			}
+
+			@media (max-width: 560px) {
+				.wrap {
+					padding: 40px 16px 72px;
+					gap: 44px;
+				}
+				.tagline {
+					font-size: 15px;
+				}
+				.projects {
+					grid-template-columns: repeat(2, minmax(0, 1fr));
+					gap: 12px;
+				}
+				.card-body {
+					padding: 10px;
+				}
+				.card-title {
+					font-size: 13px;
+				}
+				.archive {
+					grid-template-columns: 1fr;
+				}
+			}
+			@media (prefers-reduced-motion: reduce) {
+				.cursor, .end-cursor {
+					animation: none;
+				}
+			}
+		</style>
 	</head>
 	<body>
-		<div id="header">
-			<h1>Edmund Gentle</h1>
-		</div>
-		<div id="main">
-			<div class="section">
-				<p style="
-    text-align: center;
-">Software developer based in Plymouth, UK</p>
+		<div class="wrap">
+			<header>
+				<p class="prompt" aria-hidden="true"><span class="user">edmund@plymouth</span>:<span class="path">~</span>$ whoami</p>
+				<h1>Edmund Gentle<span class="cursor" aria-hidden="true">_</span></h1>
+				<p class="tagline">// Software developer based in Plymouth, UK</p>
 				<ul class="social">
-					<li><a href="https://github.com/edmundgentle" target="_blank"><img height="32" width="32" src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/github.svg" />
- GitHub</a></li>
-					<li><a href="https://uk.linkedin.com/in/edmundgentle" target="_blank"><img height="32" width="32" src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/linkedin.svg" />
- LinkedIn</a></li>
-					<li><a href="https://stackoverflow.com/users/1507262/edmund-gentle" target="_blank"><img height="32" width="32" src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/stackoverflow.svg" />
- Stack Overflow</a></li>
-					<li><a href="https://www.facebook.com/EdmundGentle" target="_blank"><img height="32" width="32" src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/facebook.svg" />
- Facebook</a></li>
-					
+					<li><a href="https://github.com/edmundgentle" target="_blank" rel="me noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</a></li>
+					<li><a href="https://uk.linkedin.com/in/edmundgentle" target="_blank" rel="me noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a></li>
+					<li><a href="https://stackoverflow.com/users/1507262/edmund-gentle" target="_blank" rel="me noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15.725 0l-1.72 1.277 6.39 8.588 1.716-1.277L15.725 0zm-3.94 3.418l-1.369 1.644 8.225 6.85 1.369-1.644-8.225-6.85zm-3.15 4.465l-.905 1.94 9.702 4.517.904-1.94-9.701-4.517zm-1.85 4.86l-.44 2.093 10.473 2.201.44-2.092-10.473-2.203zM1.89 15.47V24h19.19v-8.53h-2.133v6.397H4.021v-6.396H1.89zm4.265 2.133v2.13h10.66v-2.13H6.154Z"/></svg>Stack Overflow</a></li>
 				</ul>
-			</div>
-			<div class="section">
-				<ul class="gallery">
-					<li><a href="http://www.talk4meaning.co.uk" target="_blank"><img src="/box_logos/talk4meaning.jpg" /></a></li>
-					<li><a href="http://travelly.edmundgentle.com" target="_blank"><img src="/box_logos/travelly.png" /></a></li>
-					<li><a href="https://edmundgentle.github.io/buttons" target="_blank"><img src="/box_logos/cbb.png" /></a></li>
-					<li><a href="https://github.com/edmundgentle/password" target="_blank"><img src="/box_logos/password.png" /></a></li>
-					<li><a href="https://github.com/edmundgentle/time" target="_blank"><img src="/box_logos/time.png" /></a></li>
-					<li><a href="https://github.com/edmundgentle/light" target="_blank"><img src="/box_logos/light.png" /></a></li>
+			</header>
+
+			<section aria-labelledby="projects-heading">
+				<h2 id="projects-heading"><span aria-hidden="true"><span class="dollar">$</span> ls ./</span>projects</h2>
+				<ul class="projects">
+					<li><a class="card" href="https://beepltd.com/" target="_blank" rel="noopener"><img src="/box_logos/beep.png" width="200" height="200" alt="Beep logo"><span class="card-body"><span class="card-title">Beep</span><span class="card-kind">Software consultancy</span></span></a></li>
+					<li><a class="card" href="https://metro-154aa.web.app/" target="_blank" rel="noopener"><img src="/box_logos/metro.png" width="200" height="200" alt="Metro logo"><span class="card-body"><span class="card-title">Metro</span><span class="card-kind">Travel guide mobile app</span></span></a></li>
+					<li><a class="card" href="https://billy-b84d8.web.app/" target="_blank" rel="noopener"><img src="/box_logos/billy.png" width="200" height="200" alt="Billy logo"><span class="card-body"><span class="card-title">Billy</span><span class="card-kind">Mobile app</span></span></a></li>
+					<li><div class="card"><img src="/box_logos/flavor.png" width="200" height="200" alt="Flavor logo"><span class="card-body"><span class="card-title">Flavor</span><span class="card-kind">Mobile app</span></span></div></li>
+					<li><a class="card" href="https://apppage.dev/" target="_blank" rel="noopener"><img src="/box_logos/apppage.svg" width="200" height="200" alt="App Page logo"><span class="card-body"><span class="card-title">App Page</span><span class="card-kind">Developer tool</span></span></a></li>
+					<li><a class="card" href="https://hookk.dev/" target="_blank" rel="noopener"><img src="/box_logos/hookk.svg" width="200" height="200" alt="Hookk logo"><span class="card-body"><span class="card-title">Hookk</span><span class="card-kind">Developer tool</span></span></a></li>
+					<li><a class="card" href="https://edmundgentle.github.io/buttons" target="_blank" rel="noopener"><img src="/box_logos/cbb.png" width="200" height="200" alt="CSS3 Button Box logo"><span class="card-body"><span class="card-title">CSS3 Button Box</span><span class="card-kind">CSS button generator</span></span></a></li>
+					<li><a class="card" href="https://github.com/edmundgentle/password" target="_blank" rel="noopener"><img src="/box_logos/password.png" width="200" height="200" alt="Password logo"><span class="card-body"><span class="card-title">Password</span><span class="card-kind">jQuery password validation</span></span></a></li>
+					<li><a class="card" href="https://github.com/edmundgentle/time" target="_blank" rel="noopener"><img src="/box_logos/time.png" width="200" height="200" alt="Time logo"><span class="card-body"><span class="card-title">Time</span><span class="card-kind">jQuery &amp; PHP plugin</span></span></a></li>
+					<li><a class="card" href="https://github.com/edmundgentle/light" target="_blank" rel="noopener"><img src="/box_logos/light.png" width="200" height="200" alt="Light logo"><span class="card-body"><span class="card-title">Light</span><span class="card-kind">Super simple lightbox</span></span></a></li>
 				</ul>
-			</div>
-			<h2>Previous Projects</h2>
-			<div class="section">
-				<ul class="gallery past">
-					<li><a href="#"><img src="/box_logos/miniman.jpg" /></a></li>
-					<li><a href="https://lateremail.wordpress.com/" target="_blank"><img src="/box_logos/later.png" /></a></li>
-					<li><a href="https://github.com/edmundgentle/devonportlive" target="_blank"><img src="/box_logos/devonportlive.png" /></a></li>
-					<li><a href="#"><img src="/box_logos/boardroom.png" /></a></li>
-					<li><a href="#"><img src="/box_logos/nh.png" /></a></li>
-					<li><a href="#"><img src="/box_logos/nh_devs.png" /></a></li>
-					<li><a href="#"><img src="/box_logos/tibbl.jpg" /></a></li>
-					<li><a href="https://github.com/edmundgentle/wordpressthemes/tree/master/sife" target="_blank"><img src="/box_logos/sife.png" /></a></li>
-					<li><a href="https://github.com/edmundgentle/wordpressthemes/tree/master/tothedepths" target="_blank"><img src="/box_logos/ttd.gif" /></a></li>
-					<li><a href="#"><img src="/box_logos/beau.jpg" /></a></li>
-					<li><a href="https://github.com/edmundgentle/wordpressthemes/tree/master/surfer" target="_blank"><img src="/box_logos/supboarder.gif" /></a></li>
-					<li><a href="#"><img src="/box_logos/wfc.png" /></a></li>
-					<li><a href="https://github.com/edmundgentle/wordpressthemes/tree/master/theknowledge" target="_blank"><img src="/box_logos/theknowledge.png" /></a></li>
-					<li><a href="https://github.com/edmundgentle/wordpressthemes/tree/master/richardwalke" target="_blank"><img src="/box_logos/rw.png" /></a></li>
-					<li><a href="#"><img src="/box_logos/moviestar.png" /></a></li>
-					<li><a href="https://github.com/edmundgentle/wordpressthemes/tree/master/pbab" target="_blank"><img src="/box_logos/sct.png" /></a></li>
-					<li><a href="https://github.com/edmundgentle/wordpressthemes/tree/master/nicolemackey" target="_blank"><img src="/box_logos/mackey.png" /></a></li>
-                    <li><a href="#"><img src="/box_logos/trufflehog.jpg" /></a></li>
-                    <li><a href="https://github.com/edmundgentle/wordpressthemes/tree/master/enactus" target="_blank"><img src="/box_logos/en.png" /></a></li>
-                </ul>
-			</div>
+			</section>
+
+			<section aria-labelledby="archive-heading">
+				<h2 id="archive-heading"><span aria-hidden="true"><span class="dollar">$</span> ls ./</span>archive<span class="sr-only"> – previous projects</span></h2>
+				<ul class="archive">
+					<li><a class="item" href="http://www.talk4meaning.co.uk" target="_blank" rel="noopener"><img src="/box_logos/talk4meaning.jpg" width="44" height="44" loading="lazy" alt=""><span class="item-text"><span class="item-title">Talk4Meaning</span><span class="item-kind">Website</span></span></a></li>
+					<li><div class="item"><img src="/box_logos/travelly.png" width="44" height="44" loading="lazy" alt=""><span class="item-text"><span class="item-title">Travelly</span><span class="item-kind">Places pin board</span></span></div></li>
+					<li><div class="item"><img src="/box_logos/miniman.jpg" width="44" height="44" loading="lazy" alt=""><span class="item-text"><span class="item-title">Miniman Gaming</span><span class="item-kind">Flash game website</span></span></div></li>
+					<li><a class="item" href="https://lateremail.wordpress.com/" target="_blank" rel="noopener"><img src="/box_logos/later.png" width="44" height="44" loading="lazy" alt=""><span class="item-text"><span class="item-title">Later</span><span class="item-kind">Email tool</span></span></a></li>
+					<li><a class="item" href="https://github.com/edmundgentle/devonportlive" target="_blank" rel="noopener"><img src="/box_logos/devonportlive.png" width="44" height="44" loading="lazy" alt=""><span class="item-text"><span class="item-title">Devonport Live</span><span class="item-kind">Open source</span></span></a></li>
+					<li><div class="item"><img src="/box_logos/boardroom.png" width="44" height="44" loading="lazy" alt=""><span class="item-text"><span class="item-title">Board-Room</span><span class="item-kind">Marketplace website</span></span></div></li>
+					<li><div class="item"><img src="/box_logos/nh.png" width="44" height="44" loading="lazy" alt=""><span class="item-text"><span class="item-title">newhaze</span><span class="item-kind">Flash game community</span></span></div></li>
+					<li><div class="item"><img src="/box_logos/nh_devs.png" width="44" height="44" loading="lazy" alt=""><span class="item-text"><span class="item-title">newhaze developers</span></span></div></li>
+					<li><div class="item"><img src="/box_logos/tibbl.jpg" width="44" height="44" loading="lazy" alt=""><span class="item-text"><span class="item-title">tibbl</span><span class="item-kind">Website builder</span></span></div></li>
+					<li><a class="item" href="https://github.com/edmundgentle/wordpressthemes/tree/master/sife" target="_blank" rel="noopener"><img src="/box_logos/sife.png" width="44" height="44" loading="lazy" alt=""><span class="item-text"><span class="item-title">SIFE Plymouth</span><span class="item-kind">WordPress theme</span></span></a></li>
+					<li><a class="item" href="https://github.com/edmundgentle/wordpressthemes/tree/master/tothedepths" target="_blank" rel="noopener"><img src="/box_logos/ttd.gif" width="44" height="44" loading="lazy" alt=""><span class="item-text"><span class="item-title">To The Depths</span><span class="item-kind">WordPress theme</span></span></a></li>
+					<li><div class="item"><img src="/box_logos/beau.jpg" width="44" height="44" loading="lazy" alt=""><span class="item-text"><span class="item-title">Beau</span><span class="item-kind">E-commerce website</span></span></div></li>
+					<li><a class="item" href="https://github.com/edmundgentle/wordpressthemes/tree/master/surfer" target="_blank" rel="noopener"><img src="/box_logos/supboarder.gif" width="44" height="44" loading="lazy" alt=""><span class="item-text"><span class="item-title">SUP Boarder</span><span class="item-kind">WordPress theme</span></span></a></li>
+					<li><div class="item"><img src="/box_logos/wfc.png" width="44" height="44" loading="lazy" alt=""><span class="item-text"><span class="item-title">Wet Felting Company</span><span class="item-kind">WordPress theme</span></span></div></li>
+					<li><a class="item" href="https://github.com/edmundgentle/wordpressthemes/tree/master/theknowledge" target="_blank" rel="noopener"><img src="/box_logos/theknowledge.png" width="44" height="44" loading="lazy" alt=""><span class="item-text"><span class="item-title">The Knowledge</span><span class="item-kind">WordPress theme</span></span></a></li>
+					<li><a class="item" href="https://github.com/edmundgentle/wordpressthemes/tree/master/richardwalke" target="_blank" rel="noopener"><img src="/box_logos/rw.png" width="44" height="44" loading="lazy" alt=""><span class="item-text"><span class="item-title">Richard Walke</span><span class="item-kind">WordPress theme</span></span></a></li>
+					<li><div class="item"><img src="/box_logos/moviestar.png" width="44" height="44" loading="lazy" alt=""><span class="item-text"><span class="item-title">Movie Star</span><span class="item-kind">Chrome extension</span></span></div></li>
+					<li><a class="item" href="https://github.com/edmundgentle/wordpressthemes/tree/master/pbab" target="_blank" rel="noopener"><img src="/box_logos/sct.png" width="44" height="44" loading="lazy" alt=""><span class="item-text"><span class="item-title">Shabby Cat Theatre</span><span class="item-kind">WordPress theme</span></span></a></li>
+					<li><a class="item" href="https://github.com/edmundgentle/wordpressthemes/tree/master/nicolemackey" target="_blank" rel="noopener"><img src="/box_logos/mackey.png" width="44" height="44" loading="lazy" alt=""><span class="item-text"><span class="item-title">Mackey</span><span class="item-kind">WordPress theme</span></span></a></li>
+					<li><div class="item"><img src="/box_logos/trufflehog.jpg" width="44" height="44" loading="lazy" alt=""><span class="item-text"><span class="item-title">Trufflehog</span><span class="item-kind">WordPress theme</span></span></div></li>
+					<li><a class="item" href="https://github.com/edmundgentle/wordpressthemes/tree/master/enactus" target="_blank" rel="noopener"><img src="/box_logos/en.png" width="44" height="44" loading="lazy" alt=""><span class="item-text"><span class="item-title">Enactus Plymouth</span><span class="item-kind">WordPress theme</span></span></a></li>
+				</ul>
+			</section>
+
+			<p class="prompt" aria-hidden="true"><span class="dollar">$</span> <span class="end-cursor"></span></p>
 		</div>
-		<script type="text/javascript">
-
-		  var _gaq = _gaq || [];
-		  _gaq.push(['_setAccount', 'UA-34490430-1']);
-		  _gaq.push(['_trackPageview']);
-
-		  (function() {
-		    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
-		    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
-		    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
-		  })();
-
-		</script>
 	</body>
 </html>
